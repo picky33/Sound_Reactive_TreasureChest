@@ -1,1 +1,10 @@
+#ignore the following files
 .DS_Store
+fabrication-toolkit-options.json
+
+#ignore the following folders
+production/
+Sound_Reactive_TreasureChest-backups/
+
+#ignore the following specific extensions
+*.stl
