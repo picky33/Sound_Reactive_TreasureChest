@@ -1,0 +1,8 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+BT1,BAT_BS-2450,1,BS-2450,
+"D1, D3, D4",LED_D5.0mm_Clear,3,LED,
+MK1,POM-2244P-C3310-2-R,1,Microphone_Condenser,
+"Q1, Q2",SOT-223-3_TabPin2,2,PZT2222A,
+R2,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,1,2M,
+R3,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,1,10k,
+S1,SW_JS203011CQN,1,JS203011CQN,
